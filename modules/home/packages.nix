@@ -65,6 +65,7 @@ in
       tmux-xpanes
 
       claude-code
+      (callPackage ../../packages/caveman.nix { })
     ]
     ++ (
       if isLinux then

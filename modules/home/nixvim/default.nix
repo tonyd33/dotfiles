@@ -74,6 +74,7 @@ in
       ./fzf-lua.nix
       ./neorg.nix
       ./netrw.nix
+      ./avante.nix
     ];
 
     plugins = {
@@ -82,15 +83,15 @@ in
       # fidget.enable        = true; # LSP Progress message
 
       vim-surround.enable = true; # surround motions
-      neoconf.enable = true; # project-local configuration
-      twilight.enable = true; # focus on current code
-      which-key.enable = false; # too many keybinds sometimes
+      neoconf.enable      = true; # project-local configuration
+      twilight.enable     = false; # focus on current code
+      which-key.enable    = false; # too many keybinds sometimes
       web-devicons.enable = true; # soy icons
-      diffview.enable = true; # better diff
-      lualine.enable = true; # status line
-      nvim-ufo.enable = false; # better fold
-      refactoring.enable = true; # refactoring
-      vimwiki.enable = false;
+      diffview.enable     = true; # better diff
+      lualine.enable      = true; # status line
+      nvim-ufo.enable     = false; # better fold
+      refactoring.enable  = true; # refactoring
+      vimwiki.enable      = false;
     };
 
     highlightOverride = {

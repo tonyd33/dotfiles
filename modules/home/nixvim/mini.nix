@@ -12,7 +12,7 @@
       trailspace.enable = true;
 
       comment = {
-        enable = true;
+        enable = false;
         mappings = {
           comment = "<leader>cc";
           comment_line = "<leader>cc";
