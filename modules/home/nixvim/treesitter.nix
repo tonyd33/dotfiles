@@ -2,15 +2,27 @@
 let
   treesitter-tql-grammar = pkgs.tree-sitter.buildGrammar {
     language = "tql";
-    version = "0.4.rc2";
+    version = "0.5.rc1";
     location = "packages/tree-sitter-tql";
     src = pkgs.fetchFromGitHub {
       owner = "tonyd33";
       repo = "tql";
-      rev = "386ef2fd1b72d01126da69240965b55e07cb1131";
-      hash = "sha256-D2lVqotq1+Em3PADk81Cjjve1WDuOgJh3spsWl/COds=";
+      rev = "49677c9f000aefc0e25a49768b4982115b365807";
+      hash = "sha256-GlY9wGbNYBqmOzeCVVxv29TYNlkp3mWV8Hj8IAAme1A=";
     };
     meta.homepage = "https://github.com/tonyd33/tql";
+  };
+  adtb-grammar = pkgs.tree-sitter.buildGrammar {
+    language = "adtb";
+    version = "0.1.rc1";
+    location = "tools/tree-sitter-adtb";
+    src = pkgs.fetchFromGitHub {
+      owner = "tonyd33";
+      repo = "adtb";
+      rev = "8fbfd8a1ee572b7c2e9dd1a6a571caee780fc4ad";
+      hash = "sha256-6vgelhnUdNbepzNPl+OXQOeR0/nVnE19xk23UmtJdCE=";
+    };
+    meta.homepage = "https://github.com/tonyd33/adtb";
   };
 in
 {
@@ -21,6 +33,7 @@ in
     settings.highlight.enable = true;
     grammarPackages = pkgs.vimPlugins.nvim-treesitter.passthru.allGrammars ++ [
       treesitter-tql-grammar
+      adtb-grammar
     ];
   };
   plugins.treesitter-textobjects = {

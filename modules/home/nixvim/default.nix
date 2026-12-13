@@ -56,6 +56,8 @@ in
       extension = {
         purs = "purescript";
         tql = "tql";
+        adt = "adtb";
+        adb = "adtb";
       };
       pattern = {
         ".*/templates/.*%.yaml" = "helm";

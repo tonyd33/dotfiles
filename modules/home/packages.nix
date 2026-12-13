@@ -64,7 +64,7 @@ in
       gh
       tmux-xpanes
 
-      claude-code
+      (callPackage ../../packages/claude-code.nix { })
       (callPackage ../../packages/caveman.nix { })
     ]
     ++ (

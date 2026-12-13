@@ -11,6 +11,10 @@
       enable = false;
       settings.picker = "fzf-lua";
     };
+
+    jj = {
+      enable = true;
+    };
   };
   keymaps = [
     {

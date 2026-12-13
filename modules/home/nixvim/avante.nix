@@ -19,7 +19,7 @@ let
 in
 {
   plugins.avante = {
-    enable = true;
+    enable = false;
     package = pkgs.vimPlugins.avante-nvim.overrideAttrs {
       inherit version src;
       name = "vimplugin-avante.nvim-${version}";

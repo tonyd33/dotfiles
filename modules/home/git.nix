@@ -14,6 +14,10 @@ in
     ignores = [
       "*~"
       "*.swp"
+      ".claude"
+      ".opencode"
+      "CLAUDE.md"
+      "work"
     ];
     settings = {
       init.defaultBranch = "master";
